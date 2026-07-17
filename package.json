@@ -1,0 +1,11 @@
+{
+  "name": "book-haven-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "servor . index.html --reload"
+  },
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<!--
+  BOOK HAVEN GALLERY PAGE
+  Touchstone 2.1 scope: product images arranged in a table, product details,
+  Add to Cart buttons, shared navigation, and shared footer/form.
+  Later Touchstones enhance this HTML with CSS, JavaScript, and web storage.
+-->
+<html lang="en">
+  <head>
+    <!-- Document metadata and external project files. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Books, magazines, and accessories at Book Haven Bookstore."
+    />
+    <title>Book Haven Bookstore | Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="gallery-page">
+    <!-- Touchstone 2.1: shared site header and navigation. -->
+    <header>
+      <a href="index.html" aria-label="Book Haven home">
+        <img
+          src="assets/Client3_LogoPalette1_2E4057.png"
+          alt="Book Haven Bookstore logo"
+          width="140"
+        />
+      </a>
+      <h1>Product Gallery</h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li>
+            <a href="tea-reading-corner.html"
+              >Myanmar Tea &amp; Reading Corner</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Touchstone 2.1: gallery page content and required product table. -->
+    <main>
+      <section>
+        <h2>Books, Magazines, and Reading Accessories</h2>
+        <p>
+          Explore nine products selected by Book Haven. Use the shopping cart
+          to save products during your current browser session.
+        </p>
+        <!-- Touchstones 3.1/3.2: JavaScript opens this stored-cart view. -->
+        <button type="button" id="view-cart">View Shopping Cart</button>
+        <!-- Touchstone 3.2: modal content is created from sessionStorage. -->
+        <div
+          id="cart-modal"
+          class="modal"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="cart-title"
+          hidden
+        >
+          <div class="modal-content">
+            <button
+              type="button"
+              id="close-cart"
+              aria-label="Close shopping cart"
+            >
+              X
+            </button>
+            <h3 id="cart-title">Your Shopping Cart</h3>
+            <p id="empty-cart-message">Your cart is empty.</p>
+            <ul id="cart-items"></ul>
+            <button type="button" id="clear-cart">Clear Cart</button>
+            <button type="button" id="process-order">Process Order</button>
+          </div>
+        </div>
+
+        <!--
+          Touchstone 2.1: the client requires products in a table.
+          The gallery-table class lets Touchstone 2.2 create card styling
+          without changing the About or Tea page tables.
+        -->
+        <table class="gallery-table">
+          <caption>
+            Book Haven featured products
+          </caption>
+          <tbody>
+            <tr>
+              <!-- Book 1: Myanmar literature. -->
+              <td>
+                <img
+                  src="assets/Client3_Book1.png"
+                  alt="Classic Myanmar Novel"
+                  width="250"
+                />
+                <h3>Classic Myanmar Novel</h3>
+                <p>
+                  A classic story that presents Myanmar society, relationships,
+                  and traditional life.
+                </p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="Classic Myanmar Novel"
+                >
+                  Add to Cart
+                </button>
+              </td>
+              <!-- Book 2: society and human rights. -->
+              <td>
+                <img
+                  src="assets/Client3_Book2.png"
+                  alt="The Politics of Love in Myanmar"
+                  width="250"
+                />
+                <h3>Politics and Love in Myanmar</h3>
+                <p>
+                  This nonfiction book explores love, identity, activism, and
+                  human rights in Myanmar.
+                </p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="Politics and Love in Myanmar"
+                >
+                  Add to Cart
+                </button>
+              </td>
+              <!-- Book 3: Myanmar history. -->
+              <td>
+                <img
+                  src="assets/Client3_Book3.png"
+                  alt="A History of Myanmar"
+                  width="250"
+                />
+                <h3>A History of Myanmar</h3>
+                <p>
+                  This book introduces Myanmar history, ancient kingdoms,
+                  traditions, and social change.
+                </p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="A History of Myanmar"
+                >
+                  Add to Cart
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <!-- Magazine 1: Myanmar beauty, fashion, and culture. -->
+              <td>
+                <img
+                  src="assets/Client3_Magazine1.png"
+                  alt="STUN Beauty Myanmar"
+                  width="250"
+                />
+                <h3>STUN Beauty Myanmar</h3>
+                <p>
+                  This magazine celebrates Myanmar beauty, traditional clothing
+                  and cultural identity.
+                </p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="STUN Beauty Myanmar"
+                >
+                  Add to Cart
+                </button>
+              </td>
+              <!-- Magazine 2: Myanmar politics and democracy. -->
+              <td>
+                <img
+                  src="assets/Client3_Magazine2.png"
+                  alt="TIME: Burma Unbound"
+                  width="250"
+                />
+                <h3>TIME: Burma Unbound</h3>
+                <p>
+                  This magazine explores political change and democracy in
+                  Myanmar.
+                </p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="TIME: Burma Unbound"
+                >
+                  Add to Cart
+                </button>
+              </td>
+              <!-- Magazine 3: Myanmar travel and culture. -->
+              <td>
+                <img
+                  src="assets/Client3_Magazine3.png"
+                  alt="The Burma Chronicles"
+                  width="250"
+                />
+                <h3>The Burma Chronicles</h3>
+                <p>
+                  This travel feature introduces Myanmar landmarks, street food,
+                  local traditions, and cultural experiences.
+                </p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="The Burma Chronicles"
+                >
+                  Add to Cart
+                </button>
+              </td>
+            </tr>
+            <tr>
+              <!-- Accessory 1: traditional tote bag. -->
+              <td>
+                <img
+                  src="assets/Client3_ToteBag.png"
+                  alt="Traditional Tote Bag"
+                  width="250"
+                />
+                <h3>Traditional Tote Bag</h3>
+                <p>A reusable bag for books and daily items.</p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="Traditional Tote Bag"
+                >
+                  Add to Cart
+                </button>
+              </td>
+              <!-- Accessory 2: Book Haven notebook. -->
+              <td>
+                <img
+                  src="assets/Client3_Notebook.png"
+                  alt="Book Haven Bookstore notebook"
+                  width="250"
+                />
+                <h3>Book Haven Notebook</h3>
+                <p>A notebook for reading notes and new ideas.</p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="Book Haven Notebook"
+                >
+                  Add to Cart
+                </button>
+              </td>
+              <!-- Accessory 3: Myanmar traditional sticker set. -->
+              <td>
+                <img
+                  src="assets/Client3_Stickers.png"
+                  alt="Set of Myanmar traditional cultural stickers"
+                  width="250"
+                />
+                <h3>Myanmar Traditional Stickers</h3>
+                <p>A colorful sticker set featuring Myanmar culture.</p>
+                <button
+                  type="button"
+                  class="add-to-cart"
+                  data-product="Myanmar Traditional Stickers"
+                >
+                  Add to Cart
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- Touchstone 2.1: shared footer and newsletter form. -->
+    <footer>
+      <section>
+        <h2>Subscribe to Our Newsletter</h2>
+        <form action="#" method="post">
+          <label for="gallery-email">Email address</label>
+          <input type="email" id="gallery-email" name="email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> |
+        <a href="about.html">About Us</a> |
+        <a href="tea-reading-corner.html">Tea &amp; Reading Corner</a>
+      </nav>
+      <p>
+        <a href="https://www.facebook.com/">Facebook</a> |
+        <a href="https://www.instagram.com/">Instagram</a> |
+        <a href="https://www.x.com/">X</a>
+      </p>
+      <p>&copy; 2026 Book Haven Bookstore</p>
+    </footer>
+  </body>
+</html>

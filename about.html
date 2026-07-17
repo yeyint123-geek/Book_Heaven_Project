@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!--
+  BOOK HAVEN ABOUT AND CONTACT PAGE
+  Touchstone 2.1 scope: business information, hours table, feedback form,
+  custom-order fields, shared navigation, and shared footer/form.
+-->
+<html lang="en">
+  <head>
+    <!-- Document metadata and external project files. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About Book Haven Bookstore and its contact form."
+    />
+    <title>Book Haven Bookstore | About Us</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Touchstone 2.1: shared site header and navigation. -->
+    <header>
+      <a href="index.html" aria-label="Book Haven home">
+        <img
+          src="assets/Client3_LogoPalette1_2E4057.png"
+          alt="Book Haven Bookstore logo"
+          width="140"
+        />
+      </a>
+      <h1>About Us and Contact</h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html" aria-current="page">About Us</a></li>
+          <li>
+            <a href="tea-reading-corner.html"
+              >Myanmar Tea &amp; Reading Corner</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Touchstone 2.1: About Us content, table, and contact form. -->
+    <main>
+      <!-- Business story aligned with the Myanmar-focused gallery. -->
+      <section>
+        <h2>Our Story</h2>
+        <p>
+          Book Haven Bookstore is a welcoming place for readers who want to
+          explore Myanmar literature, history, politics, culture, and travel.
+          Our collection includes classic novels, educational books, cultural
+          magazines, and traditional accessories.
+        </p>
+
+        <p>
+          We also offer notebooks, tote bags, and Myanmar traditional stickers.
+          Our goal is to support local culture, encourage reading, and make it
+          easier for customers to learn more about Myanmar.
+        </p>
+      </section>
+
+      <!-- Accessible table of weekly business hours. -->
+      <section>
+        <h2>Business Hours</h2>
+        <table class="hours-table">
+          <caption>
+            Weekly opening hours
+          </caption>
+          <tbody>
+            <tr>
+              <th scope="row">Monday-Friday</th>
+              <td>9:00 a.m.-8:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Saturday</th>
+              <td>10:00 a.m.-6:00 p.m.</td>
+            </tr>
+            <tr>
+              <th scope="row">Sunday</th>
+              <td>11:00 a.m.-5:00 p.m.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!--
+        Touchstone 2.1: feedback and custom-order form.
+        Touchstone 3.1 adds the success alert.
+        Touchstone 3.2 saves valid submitted data in localStorage.
+      -->
+      <section>
+        <h2>Feedback and Custom Orders</h2>
+        <p>Send feedback, ask a question, or request a special book order.</p>
+        <form action="#" method="post" id="contact-form">
+          <p>
+            <label for="name">Full name</label><br />
+            <input type="text" id="name" name="name" required />
+          </p>
+          <p>
+            <label for="email">Email address</label><br />
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="phone">Phone number</label><br />
+            <input type="tel" id="phone" name="phone" />
+          </p>
+          <p>
+            <label for="address">Address</label><br />
+            <input type="text" id="address" name="address" />
+          </p>
+          <p>
+            <label for="message">Feedback or order details</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              cols="45"
+              required
+            ></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="custom-order" name="custom-order" />
+            <label for="custom-order"
+              >This message is a custom order request</label
+            >
+          </p>
+          <button type="submit">Submit</button>
+          <button type="reset">Clear Form</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Touchstone 2.1: shared footer and newsletter form. -->
+    <footer>
+      <section>
+        <h2>Subscribe to Our Newsletter</h2>
+        <form action="#" method="post">
+          <label for="about-email">Email address</label>
+          <input type="email" id="about-email" name="email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> |
+        <a href="about.html">About Us</a> |
+        <a href="tea-reading-corner.html">Tea &amp; Reading Corner</a>
+      </nav>
+      <p>
+        <a href="https://www.facebook.com/">Facebook</a> |
+        <a href="https://www.instagram.com/">Instagram</a> |
+        <a href="https://www.x.com/">X</a>
+      </p>
+      <p>&copy; 2026 Book Haven Bookstore</p>
+    </footer>
+  </body>
+</html>

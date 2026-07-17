@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<!--
+  BOOK HAVEN HOMEPAGE
+  Touchstone 2.1 scope: semantic HTML structure, shared header/navigation,
+  homepage content sections, client images, and shared footer/form.
+  Touchstone 2.2 styling is kept separately in styles.css.
+  Touchstones 3.1 and 3.2 behavior is kept separately in script.js.
+-->
+<html lang="en">
+  <head>
+    <!-- Document metadata and links to the external CSS and JavaScript files. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Book Haven Bookstore and its Myanmar Tea and Reading Corner."
+    />
+    <title>Book Haven Bookstore | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Touchstone 2.1: shared site header, client logo, and navigation. -->
+    <header>
+      <a href="index.html" aria-label="Book Haven home">
+        <img
+          src="assets/Client3_LogoPalette1_2E4057.png"
+          alt="Book Haven Bookstore logo"
+          width="140"
+        />
+      </a>
+      <h1>Book Haven Bookstore</h1>
+      <p>Books, community, and a warm Myanmar reading experience</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li>
+            <a href="tea-reading-corner.html"
+              >Myanmar Tea &amp; Reading Corner</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Touchstone 2.1: unique homepage content. -->
+    <main>
+      <!-- Business introduction and primary link to the product gallery. -->
+      <section>
+        <h2>Welcome to Book Haven</h2>
+        <p>
+          Book Haven is a friendly local bookstore for readers, students, and
+          families. We offer books, magazines, journals, and useful reading
+          accessories.
+        </p>
+        <p>
+          Our special Myanmar Tea &amp; Reading Corner gives customers a
+          comfortable place to read, talk about books, and enjoy Myanmar
+          culture.
+        </p>
+        <p><a href="gallery.html">Browse our featured products</a></p>
+      </section>
+
+      <!-- Current bookstore promotions. -->
+      <section>
+        <h2>Current Promotions</h2>
+        <article>
+          <h3>Reader's Welcome Offer</h3>
+          <p>Buy two books and receive 10% off a Book Haven notebook.</p>
+        </article>
+        <article>
+          <h3>Weekend Reading Set</h3>
+          <p>
+            Choose one book and one magazine for a simple weekend reading
+            bundle.
+          </p>
+        </article>
+        <article>
+          <h3>Myanmar Literature Feature</h3>
+          <p>
+            Visit our reading corner to discover selected Myanmar stories and
+            cultural writing.
+          </p>
+        </article>
+      </section>
+
+      <!-- Featured products use a class for clear Touchstone 2.2 styling. -->
+      <section class="featured-products">
+        <h2>Featured Products</h2>
+        <article>
+          <h3>A History of Myanmar</h3>
+          <img
+            src="assets/Client3_Book3.png"
+            alt="A History of Myanmar"
+            width="360"
+          />
+          <p>
+            This book introduces Myanmar history, ancient kingdoms, traditions,
+            and social change.
+          </p>
+        </article>
+        <article>
+          <h3>Traditional Tote Bag</h3>
+          <img
+            src="assets/Client3_ToteBag.png"
+            alt="Book Haven reading tote bag"
+            width="360"
+          />
+          <p>
+            A reusable tote bag for carrying books, notebooks, and magazines.
+          </p>
+        </article>
+      </section>
+
+      <!-- Customer benefits offered by Book Haven. -->
+      <section>
+        <h2>Shopping Perks</h2>
+        <ul>
+          <li>Helpful recommendations from local book lovers</li>
+          <li>Special orders for books that are not currently in stock</li>
+          <li>Community reading events and cultural programs</li>
+          <li>A quiet space for reading and discussion</li>
+        </ul>
+      </section>
+
+      <!-- Categories match the Myanmar-focused products in the gallery. -->
+      <section>
+        <h2>Product Categories</h2>
+        <ul>
+          <li>Classic Myanmar literature</li>
+          <li>Myanmar history, politics, and human rights</li>
+          <li>Myanmar fashion and cultural magazines</li>
+          <li>Myanmar travel and lifestyle magazines</li>
+          <li>Traditional tote bags, notebooks, and stickers</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Touchstone 2.1: shared footer and newsletter form on every page. -->
+    <footer>
+      <section>
+        <h2>Subscribe to Our Newsletter</h2>
+        <form action="#" method="post">
+          <label for="home-email">Email address</label>
+          <input type="email" id="home-email" name="email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> |
+        <a href="about.html">About Us</a> |
+        <a href="tea-reading-corner.html">Tea &amp; Reading Corner</a>
+      </nav>
+      <p>
+        <a href="https://www.facebook.com/">Facebook</a> |
+        <a href="https://www.instagram.com/">Instagram</a> |
+        <a href="https://www.x.com/">X</a>
+      </p>
+      <p>&copy; 2026 Book Haven Bookstore</p>
+    </footer>
+  </body>
+</html>
